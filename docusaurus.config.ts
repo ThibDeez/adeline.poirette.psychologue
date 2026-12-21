@@ -20,12 +20,6 @@ const config: Config = {
   tagline: 'Psychologue clinicienne spécialisée en périnatalité et accompagnement à la parentalité',
   favicon: 'img/favicon.ico',
 
-  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
-  future: {
-    v4: true,
-    experimental_vcs: false, // Publication dates are explicit; no Git history needed.
-  },
-
   // Set the production url of your site here
   url: 'https://www.adelinepoirette-psychologue.fr',
   // Set the /<baseUrl>/ pathname under which your site is served
@@ -151,8 +145,6 @@ const config: Config = {
           customCss: './src/css/custom.css',
         },
         sitemap: {
-          changefreq: 'weekly',
-          priority: 0.5,
           ignorePatterns: [
             '/search',
             '/blog/archive',

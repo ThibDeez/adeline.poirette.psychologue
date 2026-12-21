@@ -4,8 +4,10 @@ Site vitrine construit avec Docusaurus, React et TypeScript. Il est publié sur 
 
 ## Prérequis
 
-- Node.js 20 ou supérieur
+- Node.js 26.15.1 ou supérieur, requis par la version Docusaurus canary utilisée
 - npm
+
+Avec NVM, la commande `nvm use` sélectionne la version indiquée dans `.nvmrc`.
 
 ## Installer et lancer le site
 

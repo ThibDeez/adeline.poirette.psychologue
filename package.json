@@ -15,9 +15,8 @@
         "typecheck": "tsc"
     },
     "dependencies": {
-        "@docusaurus/core": "3.10.2",
-        "@docusaurus/faster": "3.10.2",
-        "@docusaurus/preset-classic": "3.10.2",
+        "@docusaurus/core": "4.0.0-canary-7262-4d1c82a",
+        "@docusaurus/preset-classic": "4.0.0-canary-7262-4d1c82a",
         "@mdx-js/react": "3.1.1",
         "clsx": "2.1.1",
         "prism-react-renderer": "2.4.1",
@@ -25,10 +24,12 @@
         "react-dom": "19.3.1"
     },
     "devDependencies": {
-        "@docusaurus/module-type-aliases": "3.10.2",
-        "@docusaurus/tsconfig": "3.10.2",
-        "@docusaurus/types": "3.10.2",
-        "typescript": "~7.0.2"
+        "@docusaurus/module-type-aliases": "4.0.0-canary-7262-4d1c82a",
+        "@docusaurus/tsconfig": "4.0.0-canary-7262-4d1c82a",
+        "@docusaurus/types": "4.0.0-canary-7262-4d1c82a",
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.4",
+        "typescript": "~7.1.2"
     },
     "browserslist": {
         "production": [
@@ -43,6 +44,6 @@
         ]
     },
     "engines": {
-        "node": ">=20.0"
+        "node": ">=26.15.1"
     }
 }
