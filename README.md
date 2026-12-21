@@ -1,37 +1,59 @@
-# Adeline Poirette — Psychologue clinicienne
+# Site web d’Adeline Poirette
 
-Site vitrine construit avec Docusaurus, React et TypeScript. Le site est hébergé sur GitHub Pages avec un domaine personnalisé.
+Site vitrine construit avec Docusaurus, React et TypeScript. Il est publié sur GitHub Pages avec le domaine `www.adelinepoirette-psychologue.fr`.
 
 ## Prérequis
 
 - Node.js 20 ou supérieur
 - npm
 
-## Développement local
+## Installer et lancer le site
 
-Installer les dépendances puis lancer le serveur de développement :
+Depuis la racine du dépôt, installer les dépendances puis démarrer le serveur local.
 
 ```sh
 npm ci
 npm start
 ```
 
-## Vérifier et prévisualiser le build
+Le site est accessible à l’adresse `http://localhost:3000`. Le serveur reste actif jusqu’à son arrêt avec `Ctrl+C`.
+
+## Vérifier et prévisualiser
+
+Vérifier le typage et générer le site statique.
 
 ```sh
 npm run typecheck
 npm run build
-npm run serve
 ```
 
-`npm run serve` prévisualise le site généré dans le dossier `build/`.
+Prévisualiser le résultat de compilation avec `npm run serve`. Le site généré se trouve dans le dossier `build/`.
+
+## Nettoyer les fichiers générés
+
+Pour supprimer les fichiers de compilation et les caches Docusaurus, lancer la commande suivante.
+
+```sh
+npm run clear
+```
+
+Cette commande supprime `build/`, `.docusaurus/` et `node_modules/.cache/`.
 
 ## Publier sur GitHub Pages
 
-Après avoir vérifié le build, lancer :
+Après les vérifications, publier le site avec la commande suivante.
 
 ```sh
 npm run deploy
 ```
 
-La publication est manuelle : ce dépôt ne contient actuellement aucun workflow GitHub Actions pour lancer les vérifications ou publier automatiquement. Le fichier `static/CNAME` conserve le domaine personnalisé lors du build.
+La publication est manuelle. Le dépôt ne contient pas de workflow GitHub Actions pour compiler ou publier le site. Le fichier `static/CNAME` conserve le domaine personnalisé dans la version publiée.
+
+## Fichiers techniques utiles
+
+- `docusaurus.config.ts` configure le site, ses URL, sa navigation et son sitemap.
+- `src/data/navigation.ts` regroupe les liens de navigation et les coordonnées utilisées dans plusieurs composants.
+- `src/components/` contient les composants réutilisables et les données structurées.
+- `src/theme/` contient les adaptations du thème Docusaurus, dont le pied de page.
+- `src/css/` contient les styles globaux.
+- `static/` contient les images, le fichier `robots.txt` et la configuration du domaine personnalisé.

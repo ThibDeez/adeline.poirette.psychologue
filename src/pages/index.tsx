@@ -61,8 +61,13 @@ export default function Home(): ReactNode {
         <div className={styles.art} aria-hidden="true"><div className={styles.arch}><div className={styles.sun} /><div className={styles.hillOne} /><div className={styles.hillTwo} /><div className={styles.line} /></div><span>Écouter. Comprendre. Accompagner.</span></div>
       </section>
       <div className={styles.facts}><span>Adultes, périnatalité & parentalité</span><span>Séance de 1 heure</span><span>50 € la consultation</span><span>Dispositif Mon soutien psy</span></div>
-      <section className={styles.section}>
-        <div className={styles.sectionHeading}><Heading as="h2" id="qui-suis-je">Qui suis-je ?</Heading></div>
+      <section className={`${styles.section} ${styles.about}`}>
+        <div className={styles.aboutProfile}>
+          <div className={styles.sectionHeading}><Heading as="h2" id="qui-suis-je">Qui suis-je ?</Heading></div>
+          <div className={styles.profilePhotoFrame}>
+            <img className={styles.profilePhoto} src="/img/adeline-poirette.jpg" alt="Adeline Poirette, psychologue clinicienne" width={750} height={1241} loading="lazy" decoding="async" />
+          </div>
+        </div>
         <div className={styles.prose}><p>Je suis psychologue clinicienne diplômée depuis 2015. J’accompagne des adultes à différentes périodes de leur vie : pour traverser une difficulté, mieux comprendre ce qui se rejoue dans certaines situations ou relations, ou prendre un temps pour soi lorsque quelque chose ne va plus comme avant.</p><p>Au fil de mon parcours professionnel, je me suis particulièrement spécialisée dans les questions liées à la <strong>périnatalité et à la parentalité</strong>. Je suis notamment titulaire d’un <strong>diplôme universitaire en psychopathologie périnatale et développement précoce</strong>.</p><p>Cette spécialisation me permet d’accompagner les futurs parents et les parents autour de ce qui peut se vivre psychiquement pendant la grossesse, après la naissance ou dans les premières années de la parentalité : anxiété ou dépression périnatale, vécu difficile ou traumatique de l’accouchement, parcours de PMA, deuil périnatal, difficultés dans la rencontre avec son bébé, épuisement parental, questionnements autour du lien et de l’attachement.</p><Link className={styles.textLink} to="/consultations">Découvrir le cadre des consultations <span aria-hidden="true">→</span></Link></div>
       </section>
       <section className={styles.services}>
