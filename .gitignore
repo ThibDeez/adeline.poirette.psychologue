@@ -1,5 +1,4 @@
 .docusaurus
 build
 node_modules
-/my-website/
 **/.DS_Store

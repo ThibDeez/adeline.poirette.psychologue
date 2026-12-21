@@ -58,4 +58,4 @@ La publication est manuelle. Le dépôt ne contient pas de workflow GitHub Actio
 - `src/components/` contient les composants réutilisables et les données structurées.
 - `src/theme/` contient les adaptations du thème Docusaurus, dont le pied de page.
 - `src/css/` contient les styles globaux.
-- `static/` contient les images, le fichier `robots.txt` et la configuration du domaine personnalisé.
+- `static/` contient les images, le fichier `robots.txt`, la configuration du domaine personnalisé et les redirections HTML des anciennes URL avec barre finale. À mettre à jour si une page change d’adresse.
