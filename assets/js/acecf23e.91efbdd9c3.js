@@ -1,0 +1,1 @@
+"use strict";(globalThis.rspackChunkadeline_poirette_psychologue||=[]).push([[220],{1912(o){o.exports=JSON.parse('{"blogBasePath":"/blog","blogTitle":"Blog","authorsListPath":"/blog/authors"}')}}]);
