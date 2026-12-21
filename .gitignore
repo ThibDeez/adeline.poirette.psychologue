@@ -1,5 +1,5 @@
 .docusaurus
 build
 node_modules
-package-lock.json
+/my-website/
 **/.DS_Store

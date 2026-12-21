@@ -3,8 +3,6 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import {
   appointmentUrl,
-  careLinks,
-  mapsUrl,
   navigationLinks,
 } from './src/data/navigation';
 
@@ -67,14 +65,6 @@ const config: Config = {
       },
     },
     // Favicons pour différents appareils et tailles
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'icon',
-        type: 'image/x-icon',
-        href: '/img/favicon.ico',
-      },
-    },
     {
       tagName: 'link',
       attributes: {
@@ -179,39 +169,6 @@ const config: Config = {
           className: 'button button--primary',
         },
       ],
-    },
-    footer: {
-      style: 'dark',
-      links: [
-        {
-          title: 'Navigation',
-          items: navigationLinks,
-        },
-        {
-          title: 'Accompagnements',
-          items: careLinks,
-        },
-        {
-          title: 'Rendez-vous & accès',
-          items: [
-            appointmentLink,
-            {
-              label: 'Itinéraire sur Google Maps',
-              href: mapsUrl,
-            },
-          ],
-        },
-        {
-          title: 'Informations',
-          items: [
-            {
-              label: 'Mentions légales',
-              to: '/mentions-legales',
-            },
-          ],
-        },
-      ],
-      copyright: `Copyright © ${new Date().getFullYear()} Adeline Poirette - Psychologue. Tous droits réservés.`,
     },
     prism: {
       theme: prismThemes.github,
