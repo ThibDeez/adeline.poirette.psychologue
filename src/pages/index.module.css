@@ -9,8 +9,8 @@
 .addressLink:hover, .phoneNumber:hover { color: var(--ifm-color-primary); }
 .phoneContact { margin-block: 1.2rem; }
 .phoneNumber { color: var(--ifm-color-primary); text-decoration: underline; text-underline-offset: 4px; }
-.instagramContact { align-items: flex-start; display: flex; flex-direction: column; gap: .2rem; }
-.instagramLabel { align-items: center; display: flex; gap: .35rem; }
+.socialContact { align-items: flex-start; display: flex; flex-direction: column; gap: .2rem; }
+.socialLabel { align-items: center; display: flex; gap: .35rem; }
 .small { font-size: .85rem; color: var(--site-muted); }
 .art { text-align: center; }
 .art > span { display: block; font-family: Georgia, serif; font-style: italic; color: var(--site-muted); margin-top: 1.5rem; }

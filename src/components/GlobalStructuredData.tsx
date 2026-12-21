@@ -4,6 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {
   appointmentUrl,
   instagramUrl,
+  linkedinUrl,
 } from '@site/src/data/navigation';
 
 export default function GlobalStructuredData(): ReactNode {
@@ -30,7 +31,7 @@ export default function GlobalStructuredData(): ReactNode {
         description:
           'Psychologue clinicienne diplômée depuis 2015, spécialisée en périnatalité et en accompagnement à la parentalité à Saint-Amand-les-Eaux.',
         url: siteUrl,
-        sameAs: [appointmentUrl, instagramUrl],
+        sameAs: [appointmentUrl, instagramUrl, linkedinUrl],
         hasCredential: {
           '@type': 'EducationalOccupationalCredential',
           name: 'Diplôme universitaire en psychopathologie périnatale et développement précoce',

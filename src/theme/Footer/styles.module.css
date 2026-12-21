@@ -88,7 +88,7 @@
   text-underline-offset: 4px;
 }
 
-.instagramRow {
+.socialRow {
   align-items: flex-start;
   color: #dfe7dd;
   display: flex;
@@ -98,17 +98,17 @@
   margin-top: .75rem;
 }
 
-.instagramHandle {
+.socialHandle {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
-.instagramHandle:hover {
+.socialHandle:hover {
   color: #fff;
 }
 
-.instagramLabel {
+.socialLabel {
   align-items: center;
   display: flex;
   gap: .35rem;

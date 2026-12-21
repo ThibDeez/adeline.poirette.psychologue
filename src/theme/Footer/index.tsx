@@ -2,10 +2,12 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import InstagramIcon from '@site/src/components/InstagramIcon';
+import LinkedInIcon from '@site/src/components/LinkedInIcon';
 import {
   appointmentUrl,
   careLinks,
   instagramUrl,
+  linkedinUrl,
   mapsUrl,
   navigationLinks,
   phoneNumber,
@@ -52,13 +54,22 @@ export default function Footer(): ReactNode {
               {phoneNumber}
             </Link>
           </div>
-          <div className={styles.instagramRow}>
-            <div className={styles.instagramLabel}>
+          <div className={styles.socialRow}>
+            <div className={styles.socialLabel}>
               <InstagramIcon />
               <strong>Instagram :</strong>
             </div>
-            <Link className={styles.instagramHandle} href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Compte Instagram @lapsydunord">
+            <Link className={styles.socialHandle} href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Compte Instagram @lapsydunord">
               @lapsydunord
+            </Link>
+          </div>
+          <div className={styles.socialRow}>
+            <div className={styles.socialLabel}>
+              <LinkedInIcon />
+              <strong>LinkedIn :</strong>
+            </div>
+            <Link className={styles.socialHandle} href={linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn d’Adeline Poirette">
+              Adeline Poirette
             </Link>
           </div>
         </div>

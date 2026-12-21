@@ -3,10 +3,12 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import InstagramIcon from '@site/src/components/InstagramIcon';
+import LinkedInIcon from '@site/src/components/LinkedInIcon';
 import LocalPracticeStructuredData from '@site/src/components/LocalPracticeStructuredData';
 import {
   appointmentUrl,
   instagramUrl,
+  linkedinUrl,
   mapsUrl,
   phoneNumber,
   phoneUrl,
@@ -55,7 +57,8 @@ export default function Home(): ReactNode {
         <div className={styles.heroContent}>
           <p className={styles.eyebrow}>Psychologue clinicienne · Saint-Amand-les-Eaux</p>
           <h1>Psychologue clinicienne<br /><em>à Saint-Amand-les-Eaux.</em></h1>
-          <p className={styles.intro}>J’accompagne les adultes, les futurs parents et les parents confrontés à une difficulté psychique, une période de transition ou des questionnements liés à la périnatalité et à la parentalité.</p>
+          <p className={styles.intro}>J’accompagne les adultes confrontés à des difficultés psychiques, à des périodes de transition ou à des questionnements personnels.</p>
+          <p className={styles.intro}>Spécialisée en périnatalité et parentalité, j’accompagne également les futurs parents et les parents, du désir d’enfant aux différentes étapes de la vie parentale.</p>
           <div className={styles.actions}><Link className="button button--primary" href={appointmentUrl}>Prendre rendez-vous</Link><Link className={styles.textLink} to="#qui-suis-je">En savoir plus sur mon parcours <span aria-hidden="true">↗</span></Link></div>
         </div>
         <div className={styles.art} aria-hidden="true"><div className={styles.arch}><div className={styles.sun} /><div className={styles.hillOne} /><div className={styles.hillTwo} /><div className={styles.line} /></div><span>Écouter. Comprendre. Accompagner.</span></div>
@@ -93,7 +96,7 @@ export default function Home(): ReactNode {
         </div>
       </section>
       <section className={styles.contact}>
-        <div><p className={styles.eyebrow}>Le cabinet</p><Heading as="h2" id="contact">Nous rencontrer<br /><em>à Saint-Amand-les-Eaux.</em></Heading><p><strong>Adresse :</strong><br /><Link className={styles.addressLink} href={mapsUrl}>13 Rue du 18 Juin 1940<br />59230 Saint-Amand-les-Eaux</Link></p><p className={styles.phoneContact}><strong>Téléphone :</strong><br /><Link className={styles.phoneNumber} href={phoneUrl}>{phoneNumber}</Link></p><p className={styles.instagramContact}><span className={styles.instagramLabel}><InstagramIcon /><strong>Instagram :</strong></span><Link className={styles.textLink} href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Compte Instagram @lapsydunord">@lapsydunord</Link></p><p className={styles.small}>Parking gratuit · Entrée accessible aux personnes à mobilité réduite</p></div>
+        <div><p className={styles.eyebrow}>Le cabinet</p><Heading as="h2" id="contact">Nous rencontrer<br /><em>à Saint-Amand-les-Eaux.</em></Heading><p><strong>Adresse :</strong><br /><Link className={styles.addressLink} href={mapsUrl}>13 Rue du 18 Juin 1940<br />59230 Saint-Amand-les-Eaux</Link></p><p className={styles.phoneContact}><strong>Téléphone :</strong><br /><Link className={styles.phoneNumber} href={phoneUrl}>{phoneNumber}</Link></p><p className={styles.socialContact}><span className={styles.socialLabel}><InstagramIcon /><strong>Instagram :</strong></span><Link className={styles.textLink} href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Compte Instagram @lapsydunord">@lapsydunord</Link></p><p className={styles.socialContact}><span className={styles.socialLabel}><LinkedInIcon /><strong>LinkedIn :</strong></span><Link className={styles.textLink} href={linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn d’Adeline Poirette">Adeline Poirette</Link></p><p className={styles.small}>Parking gratuit · Entrée accessible aux personnes à mobilité réduite</p></div>
         <div className={styles.appointment}><h3>Prendre rendez-vous</h3><p>Consultez les disponibilités et choisissez votre créneau directement sur Doctolib.</p><Link className="button button--primary" href={appointmentUrl}>Accéder à Doctolib</Link><p className={styles.small}>Consultations au cabinet ou en téléconsultation, uniquement sur rendez-vous.</p></div>
       </section>
       <section className={styles.localSeo} aria-labelledby="zone-consultation">

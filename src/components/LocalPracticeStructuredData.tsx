@@ -3,6 +3,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {
   instagramUrl,
+  linkedinUrl,
   mapsUrl,
   phoneUrl,
 } from '@site/src/data/navigation';
@@ -51,7 +52,7 @@ export default function LocalPracticeStructuredData(): ReactNode {
       },
     ],
     employee: {'@id': `${siteUrl}#psychologist`},
-    sameAs: [instagramUrl],
+    sameAs: [instagramUrl, linkedinUrl],
   };
 
   return (
