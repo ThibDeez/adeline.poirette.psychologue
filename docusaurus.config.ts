@@ -125,6 +125,8 @@ const config: Config = {
       'classic',
       {
         docs: false,
+        // Aucun SVG n’est importé comme composant React sur le site.
+        svgr: false,
         blog: {
           blogSidebarTitle: 'Tous les articles',
           blogSidebarCount: 'ALL',

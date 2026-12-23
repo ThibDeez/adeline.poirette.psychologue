@@ -51,6 +51,10 @@ npm run deploy
 
 La publication est manuelle. Le dépôt ne contient pas de workflow GitHub Actions pour compiler ou publier le site. Le fichier `static/CNAME` conserve le domaine personnalisé dans la version publiée.
 
+## Dépendances et sécurité
+
+Le bloc `overrides` de `package.json` épingle `parse5`, `css-select` et `css-what` sur des versions corrigées, car les plages de dépendances du canary Docusaurus utilisé ne les imposent pas encore. Le chargeur SVGR est désactivé dans `docusaurus.config.ts`, car le site n’importe pas de fichiers SVG comme composants React. Après une mise à jour de Docusaurus, vérifier si ces overrides sont toujours nécessaires.
+
 ## Fichiers techniques utiles
 
 - `docusaurus.config.ts` configure le site, ses URL, sa navigation et son sitemap.

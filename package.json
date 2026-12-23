@@ -31,6 +31,11 @@
         "@types/react": "^19.3.4",
         "typescript": "~7.1.2"
     },
+  "overrides": {
+    "parse5": "8.1.1",
+    "css-select": "7.0.0",
+    "css-what": "8.1.0"
+  },
     "browserslist": {
         "production": [
             ">0.5%",
