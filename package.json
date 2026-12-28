@@ -25,7 +25,7 @@
     },
     "devDependencies": {
         "@docusaurus/module-type-aliases": "4.0.0-canary-7262-4d1c82a",
-        "@docusaurus/tsconfig": "4.0.0-canary-7262-4d1c82a",
+        "@docusaurus/tsconfig": "4.0.0-canary-7285-a6c9d93",
         "@docusaurus/types": "4.0.0-canary-7278-b16da5f",
         "@types/node": "^26.6.12",
         "@types/react": "^19.3.4",
