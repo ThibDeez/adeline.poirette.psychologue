@@ -21,7 +21,7 @@ export default function Root({children}: {children: React.ReactNode}) {
         <Link
           className="button button--primary mobileAppointmentButton"
           href={appointmentUrl}
-          aria-label="Prendre rendez-vous sur Doctolib">
+          aria-label="Prendre rendez-vous en ligne">
           Prendre rendez-vous
         </Link>
       </aside>

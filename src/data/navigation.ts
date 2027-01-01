@@ -14,7 +14,7 @@ export const careLinks = [
 ];
 
 export const appointmentUrl =
-  'https://www.doctolib.fr/psychologue/saint-amand-les-eaux/adeline-poirette';
+  'https://www.ibookthedate.fr/psychologue-clinicienne/59230-saintamandleseaux/adeline-poirette';
 
 export const mapsUrl =
   'https://www.google.com/maps/search/?api=1&query=13+Rue+du+18+Juin+1940+Saint-Amand-les-Eaux';

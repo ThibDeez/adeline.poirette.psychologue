@@ -105,7 +105,7 @@ export default function Footer(): ReactNode {
 
         <div className={styles.appointment}>
           <p className={styles.appointmentLabel}>Prendre rendez-vous</p>
-          <p>Consultez les disponibilités et choisissez votre créneau directement sur Doctolib.</p>
+          <p>Consultez les disponibilités et choisissez votre créneau directement sur iBookTheDate.</p>
           <Link className="button button--primary" href={appointmentUrl}>
             Voir les disponibilités
           </Link>

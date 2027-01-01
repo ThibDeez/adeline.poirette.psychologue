@@ -51,11 +51,11 @@ Pour connaître les modalités de traitement de ces données et exercer vos droi
 
 ### Rendez-vous et services externes
 
-La prise de rendez-vous s’effectue sur Doctolib. Les informations que vous y communiquez sont traitées dans le cadre de ce service et de la gestion des rendez-vous du cabinet ; elles ne sont pas enregistrées sur ce site vitrine.
+La prise de rendez-vous s’effectue sur iBookTheDate. Les informations que vous y communiquez sont traitées dans le cadre de ce service et de la gestion des rendez-vous du cabinet ; elles ne sont pas enregistrées sur ce site vitrine.
 
-Les liens vers Doctolib et Google Maps vous conduisent vers des sites externes. Aucun formulaire de réservation ni carte de ces services n’est intégré aux pages. Lorsque vous les consultez, leurs propres politiques de confidentialité s’appliquent.
+Les liens vers iBookTheDate et Google Maps vous conduisent vers des sites externes. Aucun formulaire de réservation ni carte de ces services n’est intégré aux pages. Lorsque vous les consultez, leurs propres politiques de confidentialité s’appliquent.
 
-Pour une question relative à vos données de rendez-vous ou à votre suivi, contactez le cabinet au [06 14 47 70 00](tel:+33614477000) ou par l’intermédiaire de [Doctolib](https://www.doctolib.fr/psychologue/saint-amand-les-eaux/adeline-poirette). Cette page décrit uniquement le fonctionnement du site vitrine.
+Pour une question relative à vos données de rendez-vous ou à votre suivi, contactez le cabinet au [06 14 47 70 00](tel:+33614477000) ou par l’intermédiaire d’[iBookTheDate](https://www.ibookthedate.fr/psychologue-clinicienne/59230-saintamandleseaux/adeline-poirette). Cette page décrit uniquement le fonctionnement du site vitrine.
 
 ## Confidentialité des consultations
 

@@ -45,7 +45,7 @@ const frequentlyAskedQuestions = [
   },
   {
     question: 'Comment prendre ou déplacer un rendez-vous ?',
-    answer: 'Les rendez-vous se prennent et se gèrent sur Doctolib. En cas d’empêchement, merci de prévenir au moins 48 heures à l’avance.',
+    answer: 'Les rendez-vous se prennent et se gèrent sur iBookTheDate. En cas d’empêchement, merci de prévenir au moins 48 heures à l’avance.',
   },
 ];
 
@@ -97,7 +97,7 @@ export default function Home(): ReactNode {
       </section>
       <section className={styles.contact}>
         <div><p className={styles.eyebrow}>Le cabinet</p><Heading as="h2" id="contact">Nous rencontrer<br /><em>à Saint-Amand-les-Eaux.</em></Heading><p><strong>Adresse :</strong><br /><Link className={styles.addressLink} href={mapsUrl}>13 Rue du 18 Juin 1940<br />59230 Saint-Amand-les-Eaux</Link></p><p className={styles.phoneContact}><strong>Téléphone :</strong><br /><Link className={styles.phoneNumber} href={phoneUrl}>{phoneNumber}</Link></p><p className={styles.socialContact}><span className={styles.socialLabel}><InstagramIcon /><strong>Instagram :</strong></span><Link className={styles.textLink} href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Compte Instagram @lapsydunord">@lapsydunord</Link></p><p className={styles.socialContact}><span className={styles.socialLabel}><LinkedInIcon /><strong>LinkedIn :</strong></span><Link className={styles.textLink} href={linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn d’Adeline Poirette">Adeline Poirette</Link></p><p className={styles.small}>Parking gratuit · Entrée accessible aux personnes à mobilité réduite</p></div>
-        <div className={styles.appointment}><h3>Prendre rendez-vous</h3><p>Consultez les disponibilités et choisissez votre créneau directement sur Doctolib.</p><Link className="button button--primary" href={appointmentUrl}>Accéder à Doctolib</Link><p className={styles.small}>Consultations au cabinet ou en téléconsultation, uniquement sur rendez-vous.</p></div>
+        <div className={styles.appointment}><h3>Prendre rendez-vous</h3><p>Consultez les disponibilités et choisissez votre créneau directement sur iBookTheDate.</p><Link className="button button--primary" href={appointmentUrl}>Prendre rendez-vous en ligne</Link><p className={styles.small}>Consultations au cabinet ou en téléconsultation, uniquement sur rendez-vous.</p></div>
       </section>
       <section className={styles.localSeo} aria-labelledby="zone-consultation">
         <Heading as="h2" id="zone-consultation">Psychologue dans le secteur de Saint-Amand-les-Eaux</Heading>

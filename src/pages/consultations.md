@@ -87,9 +87,9 @@ Certaines consultations peuvent être prises en charge dans le cadre de [Mon sou
 
 ## Prendre rendez-vous
 
-Les rendez-vous se prennent exclusivement sur Doctolib :
+Les rendez-vous se prennent exclusivement sur la plateforme iBookTheDate :
 
-[Prendre rendez-vous avec Adeline Poirette](https://www.doctolib.fr/psychologue/saint-amand-les-eaux/adeline-poirette)
+[Prendre rendez-vous avec Adeline Poirette](https://www.ibookthedate.fr/psychologue-clinicienne/59230-saintamandleseaux/adeline-poirette)
 
 En cas d’empêchement, merci de prévenir au moins **48 heures à l’avance** pour annuler ou reporter le rendez-vous.
 
