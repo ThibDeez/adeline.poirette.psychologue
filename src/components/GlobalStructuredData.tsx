@@ -2,7 +2,6 @@ import type {ReactNode} from 'react';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {
-  appointmentUrl,
   instagramUrl,
   linkedinUrl,
 } from '@site/src/data/navigation';
@@ -10,6 +9,10 @@ import {
 export default function GlobalStructuredData(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   const siteUrl = new URL(useBaseUrl('/'), siteConfig.url).href;
+  const portraitUrl = new URL(
+    useBaseUrl('/img/adeline-poirette.jpg'),
+    siteConfig.url,
+  ).href;
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -28,10 +31,11 @@ export default function GlobalStructuredData(): ReactNode {
         '@id': `${siteUrl}#psychologist`,
         name: 'Adeline Poirette',
         jobTitle: 'Psychologue clinicienne',
+        image: portraitUrl,
         description:
           'Psychologue clinicienne diplômée depuis 2015, spécialisée en périnatalité et en accompagnement à la parentalité à Saint-Amand-les-Eaux.',
         url: siteUrl,
-        sameAs: [appointmentUrl, instagramUrl, linkedinUrl],
+        sameAs: [instagramUrl, linkedinUrl],
         hasCredential: {
           '@type': 'EducationalOccupationalCredential',
           name: 'Diplôme universitaire en psychopathologie périnatale et développement précoce',

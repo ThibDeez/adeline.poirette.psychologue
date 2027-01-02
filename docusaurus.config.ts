@@ -15,7 +15,7 @@ const appointmentLink = {
 
 const config: Config = {
   title: 'Adeline Poirette',
-  tagline: 'Psychologue clinicienne spécialisée en périnatalité et accompagnement à la parentalité',
+  tagline: 'Psychologue clinicienne à Saint-Amand-les-Eaux, pour adultes, périnatalité et parentalité',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
